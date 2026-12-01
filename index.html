@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#eeece8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2216%22 fill=%22%232a1f1a%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-size=%2220%22 text-anchor=%22middle%22 fill=%22%23f3ece4%22 font-family=%22Georgia%22%3Ef%3C/text%3E%3C/svg%3E">
+<title>Sotti Clinic, Dra. Fernanda Gonçalves · Harmonização orofacial em Uberlândia (prévia)</title>
+<meta name="description" content="A Dra. Fernanda Gonçalves indica só o que o seu rosto precisa. Alameda dos Pinhais, 3934, loja LP03A.">
+<meta property="og:title" content="Sotti Clinic, Dra. Fernanda Gonçalves · Uberlândia">
+<meta property="og:description" content="Harmonização facial na Cidade Jardim, Uberlândia">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="hero.webp" fetchpriority="high">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"Sotti Clinic, Dra. Fernanda Gonçalves","telephone":"+5534998797596","address":{"@type":"PostalAddress","streetAddress":"Alameda dos Pinhais, 3934, loja LP03A, Cidade Jardim","addressLocality":"Uberlândia","addressRegion":"MG","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"23"}}</script>
+<style>
+/* =========================================================
+   FLORESÇA · direção de arte "Câmara clara"
+   Luz de cabine de estética, pele, papel creme e a Didone da marca.
+   Uma ideia: a flor que abre. O arco da foto abre com a rolagem,
+   a palavra "floresça." respira por trás dela.
+   ========================================================= */
+:root{
+  --creme:#eeece8; --papel:#f8f7f4; --areia:#dedad3; --cacau:#1e1d1b; --tinta:#161513;
+  --suave:#5f5b55; --ouro:#6b5a48; --ouro-claro:#bfae98; --blush:#e6dfd6;
+  --serif:"Cormorant",Georgia,serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --entra:cubic-bezier(.22,1,.36,1); --sai:cubic-bezier(.4,0,1,1);
+  --aviso:34px; --pad:clamp(20px,5vw,72px);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+body{background:var(--creme);color:var(--tinta);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip;padding-top:var(--aviso)}
+img{display:block;max-width:100%;height:auto;color:transparent}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:3px;border-radius:4px}
+.pular{position:absolute;left:-999px;top:0;z-index:999;background:var(--cacau);color:var(--papel);padding:10px 16px}
+.pular:focus{left:12px;top:calc(var(--aviso) + 8px)}
+.wrap{width:min(1320px,100% - 2*var(--pad));margin-inline:auto}
+.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
+::selection{background:var(--blush)}
+/* grão de filme, quase invisível: tira o "digital" do creme */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:300;opacity:.05;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- faixa de prévia ---------- */
+.aviso{position:fixed;inset:0 0 auto;height:var(--aviso);z-index:400;display:flex;align-items:center;justify-content:center;padding:0 14px;background:var(--cacau);color:#f3ece4;font-size:12.5px;letter-spacing:.01em;text-align:center}
+
+/* ---------- navegação ---------- */
+.nav{position:fixed;top:calc(var(--aviso) + 14px);left:50%;z-index:200;width:min(1120px,calc(100% - 28px));transform:translateX(-50%);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 10px 10px 22px;border-radius:999px;transition:transform .5s var(--entra),background .4s,box-shadow .4s}
+.nav.vidro{background:var(--papel);box-shadow:0 0 0 1px var(--areia)}
+.nav.some{transform:translate(-50%,calc(-100% - 40px))}
+.logo{font-family:var(--serif);font-size:25px;line-height:1;letter-spacing:-.03em}
+.nav-links{display:flex;gap:28px;font-size:14px;color:var(--suave)}
+.nav-links a{position:relative;padding:6px 0}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s var(--entra)}
+.nav-links a:hover{color:var(--tinta)}
+.nav-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15px;white-space:nowrap;transition:transform .2s var(--entra),background .3s,color .3s}
+.btn:active{transform:scale(.97)}
+.btn-escuro{background:var(--cacau);color:var(--papel)}
+.btn-escuro:hover{background:#3a2c25}
+.btn-claro{background:var(--papel);color:var(--cacau)}
+.btn-linha{border:1px solid rgba(42,31,26,.22)}
+.btn-linha:hover{border-color:var(--cacau)}
+.btn svg{width:18px;height:18px}
+.menu-btn{display:none;width:48px;height:48px;border-radius:50%;background:var(--papel);place-items:center}
+.menu-btn span{display:block;width:18px;height:1.5px;background:var(--tinta);box-shadow:0 6px 0 var(--tinta)}
+
+/* ---------- HERO: a flor que abre ---------- */
+.hero{position:relative;height:190vh;height:190svh}
+.palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center}
+.marca{position:absolute;left:50%;top:calc(var(--aviso) + 13vh);transform:translateX(-50%);display:flex;font-family:var(--serif);font-weight:500;font-size:var(--fs);line-height:.82;letter-spacing:-.055em;color:var(--cacau);white-space:nowrap;pointer-events:none;user-select:none}
+.marca span{display:inline-block;transform:translateX(calc(var(--d) * var(--p,0) * 1vw)) translateY(calc(var(--p,0) * -6vh));opacity:clamp(0,calc(1 - var(--p,0) * 2.6),1);transition:none}
+.marca span{animation:sobe 1.3s var(--entra) both;animation-delay:calc(var(--i) * 45ms + .1s)}
+@keyframes sobe{from{translate:0 40%;opacity:0}to{translate:0 0;opacity:1}}
+.arco{position:relative;z-index:2;width:calc(min(34vw,440px) + var(--p,0) * (100vw - min(34vw,440px)));height:calc(min(66vh,600px) + var(--p,0) * (100vh - min(66vh,600px)));margin-top:calc(14vh * (1 - var(--p,0)));border-radius:calc((1 - var(--p,0)) * 400px) calc((1 - var(--p,0)) * 400px) calc((1 - var(--p,0)) * 26px) calc((1 - var(--p,0)) * 26px);overflow:hidden;box-shadow:0 40px 90px rgba(42,31,26,calc(.2 - var(--p,0) * .2));animation:abre 1.5s var(--entra) .25s both}
+@keyframes abre{from{clip-path:inset(30% 22% 0 22% round 400px 400px 26px 26px)}to{clip-path:inset(0 0 0 0 round 0)}}
+.arco img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(calc(1.08 - var(--p,0) * .08))}
+.arco .largo{z-index:1;object-position:20% 50%;--q:clamp(0,calc((var(--p,0) - .42) * 3.4),1);clip-path:inset(0 0 0 calc((1 - var(--q)) * 100%))}
+.arco .retrato{z-index:0}
+.arco::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(31,23,19,0) 40%,rgba(31,23,19,calc(var(--p,0) * .25)) 100%)}
+.hero-lado{position:absolute;z-index:3;bottom:clamp(28px,7vh,72px);width:min(300px,26vw);font-size:15px;line-height:1.55;color:var(--suave);opacity:calc(1 - var(--p,0) * 2.2)}
+.hero-lado.esq{left:var(--pad)}
+.hero-lado.dir{right:var(--pad);text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+.hero-lado h1{font-family:var(--serif);font-weight:400;font-size:clamp(28px,2.6vw,40px);line-height:1.05;letter-spacing:-.025em;color:var(--tinta);margin-bottom:12px}
+.nota{display:flex;align-items:center;gap:10px;font-size:13px}
+.nota b{font-family:var(--serif);font-weight:400;font-size:28px;color:var(--tinta)}
+.estrelas{color:var(--ouro);letter-spacing:2px;font-size:12px}
+.frase-final{position:absolute;z-index:3;left:var(--pad);right:var(--pad);bottom:clamp(36px,9vh,90px);color:var(--papel);font-family:var(--serif);font-size:clamp(40px,6.4vw,104px);line-height:.98;letter-spacing:-.035em;opacity:clamp(0,calc((var(--p,0) - .62) * 3.4),1);transform:translateY(calc((1 - var(--p,0)) * 40px))}
+.frase-final i{font-style:italic}
+.rolar{position:absolute;z-index:3;left:50%;bottom:22px;transform:translateX(-50%);width:1px;height:46px;background:linear-gradient(var(--suave),transparent);opacity:calc(.6 - var(--p,0) * 2)}
+
+/* ---------- manifesto: palavra por palavra ---------- */
+.manifesto{padding:clamp(110px,16vw,220px) 0 clamp(90px,12vw,170px)}
+.manifesto p{font-family:var(--serif);font-size:clamp(32px,4.6vw,72px);line-height:1.08;letter-spacing:-.03em;max-width:17ch;max-width:min(1100px,100%)}
+.manifesto .w{opacity:.5;transition:opacity .5s var(--entra)}
+.manifesto .w.on{opacity:1}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.manifesto .assina{display:flex;gap:18px;align-items:center;margin-top:44px;font-size:15px;color:var(--suave)}
+.manifesto .assina::before{content:"";width:56px;height:1px;background:var(--ouro-claro)}
+
+/* ---------- resultados ---------- */
+.resultados{background:var(--cacau);color:var(--creme);padding:clamp(90px,12vw,170px) 0;border-radius:clamp(28px,4vw,56px) clamp(28px,4vw,56px) 0 0;position:relative;z-index:2}
+.res-topo{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(40px,6vw,80px)}
+.titulo{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6.6vw,108px);line-height:.95;letter-spacing:-.04em}
+.titulo i{font-style:italic}
+.res-topo p{max-width:42ch;justify-self:end;color:rgba(243,236,228,.72)}
+.res-palco{display:grid;grid-template-columns:7fr 5fr;gap:clamp(18px,3vw,40px);align-items:start}
+.ba{position:relative;aspect-ratio:410/592;max-height:82vh;width:100%;border-radius:22px;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:#3a2c25}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .antes{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.ba-linha{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;margin-left:-1px;background:var(--papel);pointer-events:none}
+.ba-linha i{position:absolute;top:50%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--papel);color:var(--cacau);display:grid;place-items:center;box-shadow:0 14px 34px rgba(0,0,0,.3);transition:transform .25s var(--entra)}
+.ba-linha svg{width:24px;height:24px}
+.ba:active .ba-linha i{transform:scale(.92)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
+.ba:focus-within{outline:2px solid var(--ouro-claro);outline-offset:4px}
+.tag{position:absolute;top:16px;padding:7px 13px;border-radius:999px;background:rgba(20,16,14,.72);font-size:12.5px;font-weight:600;color:#fff;pointer-events:none}
+.tag.a{left:16px}.tag.d{right:16px}
+.res-col{display:flex;flex-direction:column;gap:22px}
+.res-col figure{border-radius:22px;overflow:hidden;background:#3a2c25}
+.res-col figure img{width:100%}
+.legenda{font-size:15px;color:rgba(243,236,228,.72)}
+.legenda b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(22px,2vw,28px);line-height:1.15;color:var(--creme);margin-bottom:6px}
+.res-fonte{margin-top:28px;font-size:13px;color:rgba(243,236,228,.62)}
+
+/* ---------- tratamentos: índice editorial ---------- */
+.tratamentos{background:var(--creme);padding:clamp(90px,12vw,170px) 0;position:relative}
+.trat-topo{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:clamp(36px,5vw,64px)}
+.trat-topo p{max-width:36ch;color:var(--suave)}
+.indice{list-style:none;border-top:1px solid rgba(42,31,26,.16)}
+.indice details{border-bottom:1px solid rgba(42,31,26,.16)}
+.indice summary{list-style:none;display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;padding:clamp(20px,2.4vw,30px) 0;cursor:pointer}
+.indice summary::-webkit-details-marker{display:none}
+.indice .nome{font-family:var(--serif);font-size:clamp(30px,4.4vw,64px);line-height:1;letter-spacing:-.035em;transition:transform .5s var(--entra),color .3s}
+.indice .nome small{display:block;font-family:var(--sans);font-size:14px;letter-spacing:0;color:var(--suave);margin-top:10px}
+.indice .mais{width:48px;height:48px;border-radius:50%;border:1px solid rgba(42,31,26,.22);display:grid;place-items:center;transition:transform .4s var(--entra),background .3s,color .3s}
+.indice .mais::before{content:"";width:14px;height:14px;background:linear-gradient(currentColor,currentColor) center/100% 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 100% no-repeat}
+.indice details[open] .mais{transform:rotate(45deg);background:var(--cacau);color:var(--papel);border-color:var(--cacau)}
+.ficha{display:grid;grid-template-columns:repeat(3,1fr) 1.2fr;gap:28px;padding:0 0 34px;font-size:15px;color:var(--suave)}
+.ficha dt{font-size:12.5px;font-weight:600;color:var(--tinta);margin-bottom:6px}
+.ficha .acao{align-self:end;justify-self:end}
+.indice .foto-mob{display:none}
+@media (hover:hover) and (pointer:fine){.indice summary:hover .nome{transform:translateX(18px);color:var(--ouro)}}
+.flutua{position:fixed;left:0;top:0;z-index:150;width:300px;aspect-ratio:4/5;border-radius:180px 180px 16px 16px;overflow:hidden;pointer-events:none;opacity:0;scale:.86;transition:opacity .35s var(--entra),scale .45s var(--entra);box-shadow:0 30px 70px rgba(42,31,26,.25)}
+.flutua.on{opacity:1;scale:1}
+.flutua img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s}
+.flutua img.on{opacity:1}
+
+/* ---------- o espaço ---------- */
+.espaco{padding:0 0 clamp(90px,12vw,170px)}
+.esp-grade{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(14px,2vw,28px);align-items:end}
+.esp-a{grid-column:1/9;border-radius:24px;overflow:hidden;aspect-ratio:16/9}
+.esp-b{grid-column:9/13;border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:3/4;margin-bottom:-60px}
+.esp-a img,.esp-b img{width:100%;height:115%;object-fit:cover;transform:translateY(calc(var(--py,0) * -1%))}
+.esp-a img{filter:sepia(.14) saturate(.92)}
+.esp-b img{filter:grayscale(.55) sepia(.35) saturate(.9) contrast(1.04) brightness(1.04)}
+.esp-texto{grid-column:1/8;margin-top:clamp(40px,5vw,72px)}
+.esp-texto p{margin-top:18px;max-width:46ch;color:var(--suave)}
+
+/* ---------- depoimentos ---------- */
+.vozes{background:var(--areia);padding:clamp(90px,12vw,170px) 0;overflow:hidden}
+.vozes-topo{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:40px}
+.google{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--suave)}
+.google b{font-family:var(--serif);font-weight:400;font-size:52px;line-height:1;color:var(--tinta)}
+.trilho{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(16px,2vw,24px)}
+.trilho::-webkit-scrollbar{display:none}
+.voz{background:var(--papel);border-radius:26px;padding:clamp(28px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;min-height:0}
+.voz blockquote{font-family:var(--serif);font-size:clamp(22px,1.9vw,27px);line-height:1.18;letter-spacing:-.02em}
+.voz blockquote::before{content:"“";display:block;font-size:80px;line-height:.6;color:var(--ouro-claro);margin-bottom:10px}
+.voz footer{margin-top:28px;font-size:14px;color:var(--suave)}
+.voz footer b{color:var(--tinta);font-weight:600}
+.equipe{margin-top:clamp(56px,7vw,96px);display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,64px);align-items:center}
+.pro-foto{width:clamp(110px,12vw,170px);aspect-ratio:1;border-radius:50%;object-fit:cover;object-position:50% 25%}
+.selo-f{width:clamp(110px,12vw,170px);aspect-ratio:1;border-radius:50%;background:var(--cacau);color:var(--creme);display:grid;place-items:center;font-family:var(--serif);font-size:clamp(56px,6vw,88px);letter-spacing:-.05em}
+.equipe p{font-family:var(--serif);font-size:clamp(24px,2.6vw,38px);line-height:1.18;letter-spacing:-.02em;max-width:30ch}
+.equipe small{display:block;font-family:var(--sans);font-size:14px;color:var(--suave);margin-top:14px;letter-spacing:0}
+
+/* ---------- agendar ---------- */
+.agendar{padding:clamp(90px,12vw,170px) 0;background:var(--creme)}
+.agendar-grade{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(40px,6vw,96px);align-items:start}
+.passos{list-style:none;margin-top:36px;display:grid;gap:22px;counter-reset:p}
+.passos li{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:baseline;color:var(--suave)}
+.passos li::before{counter-increment:p;content:counter(p);font-family:var(--serif);font-size:30px;color:var(--ouro)}
+.passos b{color:var(--tinta);font-weight:600}
+.cartao{background:var(--papel);border-radius:28px;padding:clamp(26px,3vw,40px);box-shadow:0 30px 80px rgba(42,31,26,.08)}
+.cartao h3{font-family:var(--serif);font-weight:400;font-size:30px;letter-spacing:-.02em}
+.cartao p.ajuda{font-size:14.5px;color:var(--suave);margin:8px 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(42,31,26,.2);font-size:14.5px;transition:background .25s,color .25s,border-color .25s,transform .15s}
+.chip:active{transform:scale(.96)}
+.chip[aria-pressed="true"]{background:var(--cacau);color:var(--papel);border-color:var(--cacau)}
+.campo{margin-top:22px}
+.campo label{display:block;font-size:13px;font-weight:600;margin-bottom:8px}
+.campo input{width:100%;min-height:52px;border-radius:14px;border:1px solid rgba(42,31,26,.2);background:#fff;padding:0 16px;font:inherit;font-size:16px}
+.previa-msg{margin-top:18px;padding:14px 16px;border-radius:14px;background:var(--creme);font-size:14px;color:var(--suave)}
+.cartao .btn{width:100%;margin-top:20px;min-height:56px;font-size:16px}
+
+/* ---------- contato + dúvidas ---------- */
+.contato{background:var(--cacau);color:var(--creme);padding:clamp(90px,12vw,150px) 0 40px;border-radius:clamp(28px,4vw,56px) clamp(28px,4vw,56px) 0 0}
+.cont-grade{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px)}
+.dados{display:grid;gap:26px;margin-top:36px}
+.dados dt{font-size:12.5px;font-weight:600;color:var(--ouro-claro);margin-bottom:4px}
+.dados dd{font-size:18px}
+.dados a{border-bottom:1px solid rgba(243,236,228,.3)}
+.duvidas details{border-bottom:1px solid rgba(243,236,228,.16)}
+.duvidas summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:22px 0;font-family:var(--serif);font-size:clamp(21px,1.9vw,26px);letter-spacing:-.01em}
+.duvidas summary::-webkit-details-marker{display:none}
+.duvidas summary::after{content:"+";font-family:var(--sans);font-size:24px;line-height:1;transition:transform .3s var(--entra)}
+.duvidas details[open] summary::after{transform:rotate(45deg)}
+.duvidas p{padding:0 0 22px;color:rgba(243,236,228,.72);max-width:56ch}
+.gigante{font-family:var(--serif);font-weight:500;font-size:var(--fs);line-height:.8;letter-spacing:-.06em;margin-top:clamp(70px,9vw,130px);background:linear-gradient(180deg,var(--creme) 30%,rgba(243,236,228,.08));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;text-align:center}
+.rodape{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:28px;padding-top:22px;border-top:1px solid rgba(243,236,228,.14);font-size:12.5px;color:rgba(243,236,228,.55)}
+
+/* ---------- barra do polegar (celular) ---------- */
+.barra{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:180;display:none;gap:8px;padding:8px;border-radius:999px;background:var(--cacau);transform:translateY(140%);transition:transform .45s var(--entra)}
+.barra.on{transform:none}
+.barra .btn{flex:1;min-height:50px}
+.barra .wa{flex:0 0 50px;padding:0;background:#25d366;color:#fff}
+
+/* ---------- revelar títulos (um gesto só, por máscara) ---------- */
+.sobe{overflow:hidden}
+.sobe>span{display:block;transform:translateY(105%);transition:transform 1.1s var(--entra)}
+.sobe.in>span{transform:none}
+
+/* ---------- menu do celular ---------- */
+.menu{position:fixed;inset:0;z-index:250;background:var(--cacau);color:var(--creme);padding:calc(var(--aviso) + 90px) var(--pad) 40px;display:flex;flex-direction:column;gap:6px;clip-path:circle(0 at calc(100% - 44px) calc(var(--aviso) + 38px));transition:clip-path .7s var(--entra);visibility:hidden}
+.menu.on{clip-path:circle(150% at calc(100% - 44px) calc(var(--aviso) + 38px));visibility:visible}
+.menu a{font-family:var(--serif);font-size:44px;line-height:1.15;letter-spacing:-.03em}
+.menu .btn{margin-top:auto}
+.menu-fechar{position:absolute;top:calc(var(--aviso) + 20px);right:20px;width:48px;height:48px;border-radius:50%;background:rgba(243,236,228,.1);font-size:24px}
+
+/* ---------- responsivo ---------- */
+@media (max-width:980px){
+  .nav-links,.nav .btn{display:none}
+  .menu-btn{display:grid}
+  .nav{padding:8px 8px 8px 20px}
+  .hero{height:auto}
+  .palco{position:relative;height:auto;min-height:0;display:block;padding:calc(var(--aviso) + 96px) var(--pad) 40px;overflow:visible}
+  .marca{position:relative;left:auto;top:auto;transform:none;font-size:calc(var(--fs-m));justify-content:center}
+  .marca span{transform:none!important;opacity:1!important}
+  .arco{width:100%!important;height:auto!important;aspect-ratio:630/660;margin:-3vw 0 0!important;border-radius:220px 220px 22px 22px!important}
+  .arco img{transform:none!important}
+  .arco .largo{display:none}
+  .arco .retrato{position:relative;opacity:1!important}
+  .arco::after{display:none}
+  .hero-lado{position:relative;bottom:auto;width:auto;opacity:1!important}
+  .hero-lado.esq{left:auto;margin-top:30px}
+  .hero-lado.dir{right:auto;text-align:left;align-items:stretch;margin-top:22px}
+  .hero-lado.dir .btn{width:100%}
+  .hero-lado h1{font-size:clamp(32px,8.6vw,44px)}
+  .frase-final,.rolar{display:none}
+  .res-topo,.res-palco,.agendar-grade,.cont-grade{grid-template-columns:1fr}
+  .res-topo p{justify-self:start}
+  .trat-topo{flex-direction:column;align-items:flex-start}
+  .ficha{grid-template-columns:1fr 1fr;gap:18px}
+  .ficha .acao{grid-column:1/-1;justify-self:stretch}
+  .ficha .acao .btn{width:100%}
+  .indice .foto-mob{display:block;grid-column:1/-1;border-radius:18px;overflow:hidden;aspect-ratio:16/10}
+  .indice .foto-mob img{width:100%;height:100%;object-fit:cover}
+  .esp-a{grid-column:1/-1}
+  .esp-b{grid-column:6/-1;margin:-48px 0 0;aspect-ratio:4/5}
+  .esp-texto{grid-column:1/-1}
+  .equipe{grid-template-columns:1fr}
+  .vozes-topo{flex-direction:column;align-items:flex-start}
+  .barra{display:flex}
+  .contato{padding-bottom:110px}
+}
+@media (max-width:420px){.ficha{grid-template-columns:1fr}.aviso{font-size:11.5px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero{height:auto}.palco{position:relative}
+  .sobe>span{transform:none}
+  .manifesto .w{opacity:1}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div class="aviso" role="note">Prévia não oficial da AureOn para a Sotti Clinic. Não é o site oficial da clínica.</div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#topo" aria-label="Sotti Clinic, início">sotti</a>
+  <nav class="nav-links" aria-label="Seções">
+    <a href="#resultados">Resultados</a><a href="#tratamentos">Tratamentos</a><a href="#espaco">O espaço</a><a href="#vozes">Avaliações</a><a href="#contato">Contato</a>
+  </nav>
+  <a class="btn btn-escuro magnetico" href="#agendar">Agendar avaliação</a>
+  <button class="menu-btn" id="abrir-menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <button class="menu-fechar" id="fechar-menu" aria-label="Fechar menu">×</button>
+  <a href="#resultados">Resultados</a><a href="#tratamentos">Tratamentos</a><a href="#espaco">O espaço</a><a href="#vozes">Avaliações</a><a href="#contato">Contato</a>
+  <a class="btn btn-claro" href="#agendar">Agendar avaliação</a>
+</div>
+
+<main id="conteudo">
+  <!-- HERO -->
+  <section class="hero" id="topo" aria-label="Sotti Clinic, Dra. Fernanda Gonçalves">
+    <div class="palco" id="palco">
+      <div class="marca" aria-hidden="true" style="--fs:clamp(90px,21vw,360px);--fs-m:25.4vw"><span style="--i:0;--d:-4">S</span><span style="--i:1;--d:-2">o</span><span style="--i:2;--d:0">t</span><span style="--i:3;--d:2">t</span><span style="--i:4;--d:4">i</span></div>
+      <div class="arco"><img class="retrato" src="hero.webp" width="472" height="494" alt="Recepção da Sotti Clinic com sofá curvo cinza, tapete e luminária suspensa" fetchpriority="high" decoding="async"></div>
+      <div class="hero-lado esq">
+        <h1>Harmonização facial na Cidade Jardim, Uberlândia</h1>
+        <p>A Dra. Fernanda Gonçalves indica só o que o seu rosto precisa. Alameda dos Pinhais, 3934, loja LP03A.</p>
+      </div>
+      <div class="hero-lado dir">
+        <div class="nota"><b>5,0</b><span><span class="estrelas" aria-hidden="true">★★★★★</span><br>23 avaliações no Google</span></div>
+        <a class="btn btn-escuro magnetico" href="#agendar">Agendar avaliação</a>
+      </div>
+      <span class="rolar" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <!-- MANIFESTO -->
+  <section class="manifesto" aria-label="Nosso jeito de cuidar">
+    <div class="wrap">
+      <p id="manifesto">La bellezza nasce dalla sottigliezza. A beleza nasce da sutileza, e é por isso que aqui se indica só o que é necessário, nada além.</p>
+      <div class="assina">Sotti Clinic, Alameda dos Pinhais, Cidade Jardim</div>
+    </div>
+  </section>
+
+  <section class="resultados" id="resultados" aria-labelledby="t-res">
+    <div class="wrap">
+      <div class="res-topo"><h2 class="titulo sobe" id="t-res"><span>Full face, antes e depois</span></h2>
+        <p>Antes e depois de harmonização full face publicado no Instagram da Sotti. Arraste a linha para comparar. Cada resultado depende de avaliação e varia de pessoa para pessoa.</p></div>
+      <div class="res-palco"><figure><div class="ba" id="ba" style="aspect-ratio:229/710">
+            <img class="depois" src="ba_d.webp" width="229" height="710" alt="Rosto de frente depois da harmonização full face" loading="lazy" decoding="async">
+            <img class="antes" src="ba_a.webp" width="229" height="710" alt="Rosto de frente antes da harmonização full face" loading="lazy" decoding="async">
+            <span class="tag a" aria-hidden="true">Antes</span><span class="tag d" aria-hidden="true">Depois</span>
+            <span class="ba-linha" aria-hidden="true"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg></i></span>
+            <input type="range" min="0" max="100" value="50" aria-label="Arraste para comparar o antes e o depois"></div></figure></div>
+    </div>
+  </section>
+  <!-- TRATAMENTOS -->
+  <section class="tratamentos" id="tratamentos" aria-labelledby="t-trat">
+    <div class="wrap">
+      <div class="trat-topo">
+        <h2 class="titulo sobe" id="t-trat"><span>Tratamentos</span></h2>
+        <p>Toque em cada um para ver para que serve, quanto tempo leva e como fica a rotina depois.</p>
+      </div>
+      <div class="indice" id="indice"><details><summary><span class="nome">Full face<small>Harmonização do rosto inteiro, planejada para parecer natural</small></span><span class="mais" aria-hidden="true"></span></summary><dl class="ficha"><div class="foto-mob"><img src="fachada.webp" alt="" loading="lazy" decoding="async"></div><div><dt>Plano</dt><dd>Definido na avaliação</dd></div><div><dt>Desconforto</dt><dd>Leve</dd></div><div><dt>Rotina</dt><dd>Varia por técnica</dd></div><div class="acao"><a class="btn btn-linha" href="#agendar">Agendar avaliação</a></div></dl></details><details><summary><span class="nome">Botox<small>Suaviza as linhas que aparecem com o movimento</small></span><span class="mais" aria-hidden="true"></span></summary><dl class="ficha"><div class="foto-mob"><img src="sala.webp" alt="" loading="lazy" decoding="async"></div><div><dt>Duração média</dt><dd>4 a 6 meses</dd></div><div><dt>Desconforto</dt><dd>Leve</dd></div><div><dt>Rotina</dt><dd>No mesmo dia</dd></div><div class="acao"><a class="btn btn-linha" href="#agendar">Agendar avaliação</a></div></dl></details><details><summary><span class="nome">Preenchimento labial<small>Volume, contorno e hidratação na medida do seu rosto</small></span><span class="mais" aria-hidden="true"></span></summary><dl class="ficha"><div class="foto-mob"><img src="fachada.webp" alt="" loading="lazy" decoding="async"></div><div><dt>Duração média</dt><dd>Cerca de 12 meses</dd></div><div><dt>Desconforto</dt><dd>Leve, com anestésico</dd></div><div><dt>Rotina</dt><dd>Inchaço leve por alguns dias</dd></div><div class="acao"><a class="btn btn-linha" href="#agendar">Agendar avaliação</a></div></dl></details><details><summary><span class="nome">Bioestimulador de colágeno<small>Firmeza e qualidade de pele de forma gradual</small></span><span class="mais" aria-hidden="true"></span></summary><dl class="ficha"><div class="foto-mob"><img src="sala.webp" alt="" loading="lazy" decoding="async"></div><div><dt>Resultado</dt><dd>Progressivo</dd></div><div><dt>Desconforto</dt><dd>Leve</dd></div><div><dt>Rotina</dt><dd>No mesmo dia</dd></div><div class="acao"><a class="btn btn-linha" href="#agendar">Agendar avaliação</a></div></dl></details></div>
+    </div>
+    <div class="flutua" id="flutua" aria-hidden="true"><img src="fachada.webp" alt="" loading="lazy" decoding="async"><img src="sala.webp" alt="" loading="lazy" decoding="async"><img src="fachada.webp" alt="" loading="lazy" decoding="async"><img src="sala.webp" alt="" loading="lazy" decoding="async"></div>
+  </section>
+
+  <section class="espaco" id="espaco" aria-labelledby="t-esp">
+    <div class="wrap esp-grade">
+      <div class="esp-a"><img src="esp_a.webp" width="455" height="532" alt="Fachada da Sotti Clinic com vitrine de vidro e painel de madeira" loading="lazy" decoding="async"></div>
+      <div class="esp-b"><img src="esp_b.webp" width="472" height="494" alt="Recepção com sofá curvo e luminária" loading="lazy" decoding="async"></div>
+      <div class="esp-texto"><h2 class="titulo sobe" id="t-esp"><span>A clínica</span></h2><p>Loja térrea na Alameda dos Pinhais, com vitrine para a rua, paredes curvas e recepção feita para esperar sem pressa.</p></div>
+    </div>
+  </section>
+  <!-- VOZES -->
+  <section class="vozes" id="vozes" aria-labelledby="t-vozes">
+    <div class="wrap">
+      <div class="vozes-topo">
+        <h2 class="titulo sobe" id="t-vozes"><span>Avaliações no Google</span></h2>
+        <a class="google" href="https://www.google.com/maps/search/?api=1&query=Sotti+Clinic+Uberl%C3%A2ndia" target="_blank" rel="noopener"><b>5,0</b><span><span class="estrelas" aria-hidden="true">★★★★★</span><br>23 avaliações no Google</span></a>
+      </div>
+      <div class="trilho">
+        <figure class="voz"><blockquote>Realizei um Full Face com a Dra Fernanda, utilizamos 9ml e ficou maravilhoso! Natural, harmônico e estou me sentindo muito mais bonita.</blockquote><footer><b>Ana Júlia Fernandes</b>, no Google</footer></figure><figure class="voz"><blockquote>Tenho muito medo de agulha, mas a Dra. Fernanda me passou muita confiança e me acalmou o tempo todo.</blockquote><footer><b>Daniella Diniz</b>, no Google</footer></figure><figure class="voz"><blockquote>Já fiz com vários profissionais, mas a Dra. Fernanda até hoje foi a melhor. Muito cuidadosa e sensata, sem exageros.</blockquote><footer><b>Amanda Gama</b>, no Google</footer></figure>
+      </div>
+      <div class="equipe">
+        <div class="selo-f" aria-hidden="true">S</div>
+        <p>Quem tem medo de agulha conta nas avaliações que a Dra. Fernanda acalmou o tempo todo. Outros dizem que ela indica o necessário, sem exagero.<small>Dra. Fernanda Gonçalves. Registro profissional: confirmar com a clínica.</small></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENDAR -->
+  <section class="agendar" id="agendar" aria-labelledby="t-ag">
+    <div class="wrap agendar-grade">
+      <div>
+        <h2 class="titulo sobe" id="t-ag"><span>Agende sua avaliação</span></h2>
+        <ol class="passos">
+          <li><span><b>Escolha o que te interessa.</b> Se ainda não sabe, tudo bem: a avaliação serve para isso.</span></li>
+          <li><span><b>A mensagem abre pronta no WhatsApp.</b> É só enviar.</span></li>
+          <li><span><b>A equipe confirma o melhor horário</b> e te explica cada passo.</span></li>
+        </ol>
+      </div>
+      <form class="cartao" id="form" novalidate>
+        <h3>O que você quer cuidar?</h3>
+        <p class="ajuda">Pode escolher mais de um.</p>
+        <div class="chips" id="chips" role="group" aria-label="Interesses"><button type="button" class="chip" aria-pressed="false">Full face</button><button type="button" class="chip" aria-pressed="false">Botox</button><button type="button" class="chip" aria-pressed="false">Lábios</button><button type="button" class="chip" aria-pressed="false">Colágeno</button><button type="button" class="chip" aria-pressed="false">Ainda não sei</button></div>
+        <div class="campo"><label for="nome">Seu primeiro nome</label><input id="nome" name="nome" autocomplete="given-name" placeholder="Ex.: Ana"></div>
+        <p class="previa-msg" id="previa" aria-live="polite"></p>
+        <button class="btn btn-escuro magnetico" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Agendar avaliação</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contato" id="contato" aria-labelledby="t-cont">
+    <div class="wrap">
+      <div class="cont-grade">
+        <div>
+          <h2 class="titulo sobe" id="t-cont"><span>Endereço e horário</span></h2>
+          <dl class="dados">
+            <div><dt>Endereço</dt><dd><a href="https://www.google.com/maps/dir/?api=1&destination=Alameda+dos+Pinhais%2C+3934%2C+loja+LP03A%2C+Cidade+Jardim%2C+Uberl%C3%A2ndia+-+MG" target="_blank" rel="noopener">Alameda dos Pinhais, 3934, loja LP03A, Cidade Jardim, Uberlândia</a></dd></div>
+            <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5534998797596" target="_blank" rel="noopener">(34) 99879-7596</a></dd></div>
+            <div><dt>Horário</dt><dd>Com hora marcada</dd></div>
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/sotti.clinic/" target="_blank" rel="noopener">@sotti.clinic</a></dd></div>
+          </dl>
+        </div>
+        <div class="duvidas"><details><summary>Vou ficar artificial?</summary><p>O objetivo é realçar o que já é seu, sem exagero. Na avaliação você vê o plano e decide junto com a profissional.</p></details><details><summary>Dói?</summary><p>A maioria das pessoas sente só um desconforto leve. Quando necessário, é usado anestésico.</p></details><details><summary>Quem não pode fazer?</summary><p>Gestantes, lactantes e pessoas com algumas condições de saúde não devem fazer certos procedimentos. Por isso a avaliação pergunta sobre o seu histórico.</p></details><details><summary>Quanto custa?</summary><p>O valor depende do plano indicado para você e é apresentado na avaliação, antes de qualquer decisão.</p></details></div>
+      </div>
+      <div class="gigante" aria-hidden="true" style="--fs:clamp(70px,22vw,380px)">Sotti</div>
+      <div class="rodape"><span>Sotti Clinic, Dra. Fernanda Gonçalves · Uberlândia, MG</span><span>Prévia feita pela AureOn para apresentação à Sotti Clinic. Não é o site oficial. Resultados variam de pessoa para pessoa. Fotos do Instagram @sotti.clinic.</span></div>
+    </div>
+  </section>
+</main>
+
+<div class="barra" id="barra">
+  <a class="btn btn-claro" href="#agendar">Agendar avaliação</a>
+  <a class="btn wa" href="https://wa.me/5534998797596" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+</div>
+
+<script>
+(() => {
+  const WHATSAPP = "5534998797596"; // WhatsApp da clínica (Google Maps)
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const desk = () => innerWidth > 980;
+  const fino = matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+  /* manifesto em palavras */
+  const man = $("#manifesto");
+  const txt = man.textContent;
+  man.innerHTML = `<span class="sr">${txt}</span><span aria-hidden="true">` + txt.split(" ").map(w => `<span class="w">${w}</span>`).join(" ") + "</span>";
+  const palavras = $$("#manifesto .w");
+
+  /* um único loop de rolagem */
+  const hero = $(".hero"), palco = $("#palco"), nav = $("#nav"), barra = $("#barra");
+  const espImgs = $$(".esp-a img, .esp-b img");
+  let ultimoY = 0, pedido = false;
+  function quadro() {
+    pedido = false;
+    const y = scrollY, vh = innerHeight;
+    if (desk() && !reduz) {
+      const total = hero.offsetHeight - vh;
+      const p = Math.min(Math.max(y / total, 0), 1);
+      palco.style.setProperty("--p", p.toFixed(4));
+    }
+    const r = man.getBoundingClientRect();
+    const prog = Math.min(Math.max((vh * .82 - r.top) / (r.height + vh * .25), 0), 1);
+    const n = reduz ? palavras.length : Math.round(prog * palavras.length);
+    palavras.forEach((w, i) => w.classList.toggle("on", i < n));
+    espImgs.forEach(img => { const q = img.parentElement.getBoundingClientRect(); const t = (q.top + q.height / 2 - vh / 2) / vh; img.style.setProperty("--py", (6 + t * 6).toFixed(2)); });
+    nav.classList.toggle("vidro", y > 40);
+    nav.classList.toggle("some", y > ultimoY && y > vh * 1.2 && !menu.classList.contains("on"));
+    const ag = $("#agendar").getBoundingClientRect(), ct = $("#contato").getBoundingClientRect();
+    barra.classList.toggle("on", y > vh * .8 && !(ag.top < vh && ag.bottom > 0) && ct.top > vh * .6);
+    ultimoY = y;
+  }
+  addEventListener("scroll", () => { if (!pedido) { pedido = true; requestAnimationFrame(quadro); } }, { passive: true });
+  addEventListener("resize", quadro, { passive: true });
+  quadro();
+
+  /* títulos que sobem (um gesto só) */
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -12% 0px" });
+  $$(".sobe").forEach(el => { [...el.children].forEach((s, i) => s.style.transitionDelay = i * 90 + "ms"); io.observe(el); });
+
+  /* comparador */
+  const ba = $("#ba");
+  if (ba) { const range = ba.querySelector("input");
+  const pos = v => ba.style.setProperty("--x", v + "%");
+  range.addEventListener("input", () => pos(range.value));
+  if (!reduz) {
+    const ensina = new IntersectionObserver(es => { if (es[0].isIntersecting) { ensina.disconnect(); let t0;
+      const f = t => { t0 ??= t; const k = Math.min((t - t0) / 1600, 1); if (range.value != 50) return; pos(50 + Math.sin(k * Math.PI * 2) * 20 * (1 - k)); if (k < 1) requestAnimationFrame(f); };
+      requestAnimationFrame(f); } }, { threshold: .55 });
+    ensina.observe(ba);
+  }
+  }
+
+  /* imagem que acompanha o cursor na lista de tratamentos */
+  const flutua = $("#flutua"), fotos = $$("#flutua img");
+  if (fino && !reduz) {
+    let fx = 0, fy = 0, mx = 0, my = 0, vivo = false;
+    const anda = () => { fx += (mx - fx) * .14; fy += (my - fy) * .14; flutua.style.transform = `translate(${fx + 48}px, ${fy - 190}px) rotate(${(mx - fx) * .04}deg)`; if (vivo) requestAnimationFrame(anda); };
+    $$("#indice summary").forEach((s, i) => {
+      s.addEventListener("pointerenter", e => { fotos.forEach((f, j) => f.classList.toggle("on", j === i)); flutua.classList.add("on"); if (!vivo) { vivo = true; fx = mx = e.clientX; fy = my = e.clientY; anda(); } });
+      s.addEventListener("pointermove", e => { mx = e.clientX; my = e.clientY; });
+      s.addEventListener("pointerleave", () => { flutua.classList.remove("on"); vivo = false; });
+    });
+  }
+
+  /* agendamento: chips + mensagem pronta */
+  const chips = $$("#chips .chip"), nome = $("#nome"), previa = $("#previa");
+  const texto = () => {
+    const esc = chips.filter(c => c.getAttribute("aria-pressed") === "true").map(c => c.textContent.toLowerCase());
+    const n = nome.value.trim();
+    return `Olá! ${n ? "Sou a " + n + ". " : ""}Vi o site da Sotti Clinic e quero agendar uma avaliação${esc.length ? " para " + esc.join(", ") : ""}.`;
+  };
+  const atualiza = () => { previa.textContent = "Mensagem: “" + texto() + "”"; };
+  chips.forEach(c => c.addEventListener("click", () => { c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") === "true" ? "false" : "true"); atualiza(); }));
+  nome.addEventListener("input", atualiza); atualiza();
+  $("#form").addEventListener("submit", e => { e.preventDefault(); window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto())}`, "_blank", "noopener"); });
+
+  /* botão magnético */
+  if (fino && !reduz) $$(".magnetico").forEach(b => {
+    b.addEventListener("pointermove", e => { const q = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - q.left - q.width / 2) * .16}px, ${(e.clientY - q.top - q.height / 2) * .3}px)`; });
+    b.addEventListener("pointerleave", () => b.style.transform = "");
+  });
+
+  /* menu do celular */
+  const menu = $("#menu"), abrir = $("#abrir-menu"), fechar = $("#fechar-menu");
+  const setMenu = on => { menu.classList.toggle("on", on); menu.setAttribute("aria-hidden", !on); abrir.setAttribute("aria-expanded", on); document.body.style.overflow = on ? "hidden" : ""; (on ? fechar : abrir).focus(); };
+  abrir.addEventListener("click", () => setMenu(true));
+  fechar.addEventListener("click", () => setMenu(false));
+  $$("#menu a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+  addEventListener("keydown", e => { if (e.key === "Escape" && menu.classList.contains("on")) setMenu(false); });
+})();
+</script>
+</body>
+</html>
